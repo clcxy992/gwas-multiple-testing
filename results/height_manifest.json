@@ -1,0 +1,37 @@
+{
+  "accession": "GCST90245992",
+  "input_url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90245001-GCST90246000/GCST90245992/GCST90245992_buildGRCh37.tsv",
+  "input_md5": "9fb7ecdc658f4067a17584efaaf6eea5",
+  "reference": "GRCh37",
+  "columns": [
+    "chromosome",
+    "base_pair_location",
+    "effect_allele",
+    "other_allele",
+    "beta",
+    "standard_error",
+    "effect_allele_frequency",
+    "p_value",
+    "variant_id",
+    "n"
+  ],
+  "cleanup": {
+    "input_rows": 1372608,
+    "invalid_or_non_autosomal_coordinate": 0,
+    "non_biallelic_snp": 0,
+    "invalid_p": 0,
+    "exact_duplicates": 0,
+    "p_underflows_with_positive_source_value": 399,
+    "m": 1372608
+  },
+  "alpha": 0.05,
+  "bh_q": 0.05,
+  "background_seed": 20261115,
+  "versions": {
+    "python": "3.10.10",
+    "numpy": "1.25.2",
+    "pandas": "2.0.3",
+    "scipy": "1.11.1",
+    "matplotlib": "3.7.2"
+  }
+}
